@@ -10,6 +10,7 @@ const WHATSAPP_NUMBER = '551421047005'
 const WHATSAPP_MESSAGE = 'Olá Bryan, vi a página do Novo Chevrolet Sonic e gostaria de mais informações.'
 
 const menuItems = [
+  { label: 'Veículos', href: '/' },
   { label: 'Início', href: '#inicio' },
   { label: 'Galeria', href: '#galeria' },
   { label: 'Destaques', href: '#destaques' },

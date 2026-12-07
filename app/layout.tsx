@@ -16,13 +16,13 @@ const dmSans = DM_Sans({
 })
 
 export const metadata: Metadata = {
-  title: 'Novo Chevrolet Sonic | Javep Chevrolet',
-  description: 'Conheça o Novo Chevrolet Sonic. Tecnologia, design e performance em um único veículo. Fale com Bryan, consultor Javep Chevrolet.',
+  title: 'Escolha seu Chevrolet | Javep Chevrolet',
+  description: 'Conheça os veículos Chevrolet da Javep e encontre o modelo ideal para você.',
   keywords: ['Chevrolet Sonic', 'Javep Chevrolet', 'carro novo', 'sedan', 'test-drive', 'Bryan'],
   authors: [{ name: 'Javep Chevrolet' }],
   openGraph: {
-    title: 'Novo Chevrolet Sonic | Javep Chevrolet',
-    description: 'Tecnologia, design e performance em um único veículo.',
+    title: 'Escolha seu Chevrolet | Javep Chevrolet',
+    description: 'Encontre o Chevrolet que combina com você.',
     type: 'website',
     locale: 'pt_BR',
   },
